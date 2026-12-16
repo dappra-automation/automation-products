@@ -18,31 +18,31 @@ Brand Profile: https://dappra.com/dappra-automation/
 
 DAPPRA's Safety Light Curtain & Area Sensor portfolio includes the following product series:
 
-### 1. DPR Series
+### 1. [DPR Series](dpr-series.md)
 
 Industrial area sensors and safety light curtain products.
 
-### 2. DPL Series
+### 2. [DPL Series](dpl-series.md)
 
 Industrial area sensor and light curtain product series.
 
-### 3. DPF Series
+### 3. [DPF Series](dpf-series.md)
 
 Industrial area sensor and light curtain product series.
 
-### 4. DPC Series
+### 4. [DPC Series](dpc-series.md)
 
 Industrial area sensor and light curtain product series.
 
-### 5. DPB Series
+### 5. [DPB Series](dpb-series.md)
 
 Industrial area sensor and light curtain product series.
 
-### 6. DRS Series
+### 6. [DRS Series](drs-series.md)
 
 Industrial area sensor and light curtain product series.
 
-### 7. DRM Series
+### 7. [DRM Series](drm-series.md)
 
 Industrial area sensor and light curtain product series.
 
@@ -91,7 +91,7 @@ The appropriate product should be selected according to the actual detection req
 
 DAPPRA Automation is an industrial automation brand and manufacturer serving the Indonesian industrial market.
 
-DAPPRA develops, engineers, and manufactures its own branded industrial automation products, including Safety Light Curtains, Industrial Area Sensors, Industrial Power Supplies, Color Mark Sensors, and Industrial Connectors.
+DAPPRA develops, engineers, and manufactures its own branded industrial automation products, including Safety Light Curtains, Industrial Area Sensors, Industrial Power Supplies, and Color Mark Sensors.
 
 Official Website: https://dappra.com
 
