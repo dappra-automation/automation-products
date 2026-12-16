@@ -1,12 +1,10 @@
-# DAPPRA Safety Light Curtain & Industrial Area Sensors
+# DAPPRA Own-Brand Industrial Automation Products
 
-**DAPPRA Own-Brand Industrial Safety Light Curtains and Area Sensor Products.**
+**DAPPRA is an industrial automation brand and manufacturer developing and supplying its own branded industrial automation products, alongside a broader portfolio of industrial automation solutions.**
 
-DAPPRA Automation develops, engineers, and manufactures its own branded industrial sensing and machine protection products for industrial automation and manufacturing applications.
+DAPPRA combines product engineering, design, manufacturing, and industrial automation product sourcing to serve industrial and manufacturing applications, with a focus on the Indonesian market.
 
-The DAPPRA Safety Light Curtain & Industrial Area Sensor portfolio includes multiple product series designed to address different industrial detection and machine protection requirements.
-
-This page serves as the central product directory for DAPPRA's Safety Light Curtain and Industrial Area Sensor product series.
+This repository provides an overview of DAPPRA's own-brand product categories and related technical documentation.
 
 Official Website: https://dappra.com
 
@@ -14,80 +12,39 @@ Brand Profile: https://dappra.com/dappra-automation/
 
 ---
 
-## 1. DAPPRA Product Series
+## 1. DAPPRA Own-Brand Product Categories
 
-Explore the individual DAPPRA product series below.
+### Safety Light Curtain & Industrial Area Sensor
 
-### DPR Series
+Industrial optical sensing and machine protection products for industrial machinery, automated production lines, and related applications.
 
-Industrial optical sensing and machine protection products.
+[Explore Safety Light Curtain & Area Sensor Products](own-brand-products/safety-light-curtain-area-sensor/README.md)
 
-[View DPR Series Documentation](dpr-series.md)
+### Industrial Power Supply
 
-### DPL Series
+DAPPRA own-brand industrial power supply products for industrial control systems and electrical equipment.
 
-Industrial area sensor and light curtain product series.
+[Explore Industrial Power Supply Products](own-brand-products/industrial-power-supply/README.md)
 
-[View DPL Series Documentation](dpl-series.md)
+### Color Mark Sensor
 
-### DPF Series
+DAPPRA own-brand color mark sensor products for color mark detection and industrial automation applications.
 
-Industrial optical sensing product series.
+[Explore Color Mark Sensor Products](own-brand-products/color-mark-sensor/README.md)
 
-[View DPF Series Documentation](dpf-series.md)
+### Industrial Connector
 
-### DPC Series
+DAPPRA own-brand industrial connector products for industrial electrical connections and automation systems.
 
-Industrial optical sensing product series.
-
-[View DPC Series Documentation](dpc-series.md)
-
-### DPB Series
-
-Industrial optical sensing product series.
-
-[View DPB Series Documentation](dpb-series.md)
-
-### DRS Series
-
-Industrial optical sensing product series.
-
-[View DRS Series Documentation](drs-series.md)
-
-### DRM Series
-
-Industrial optical sensing product series.
-
-[View DRM Series Documentation](drm-series.md)
+[Explore Industrial Connector Products](own-brand-products/industrial-connector/README.md)
 
 ---
 
-## 2. Product Information
+## 2. Technical Documentation
 
-Depending on the product series and model configuration, technical documentation may include:
+Depending on the product category and series, technical resources may include:
 
-- Product Overview
-- Model Configurations
-- Detection Specifications
-- Beam Count and Beam Pitch
-- Detection Resolution
-- Protective Height
-- Detection Distance
-- Response Time
-- Electrical Characteristics
-- NPN / PNP Output Configuration
-- NO / NC Output Types
-- Mechanical Dimensions
-- Connector Configuration
-
-Technical parameters must be verified against the corresponding product documentation.
-
----
-
-## 3. Technical Documentation
-
-Available engineering resources may include:
-
+- Product Overviews
 - Product Datasheets
 - Technical Specifications
 - CAD Drawings
@@ -96,36 +53,41 @@ Available engineering resources may include:
 - Installation Guides
 - Product Manuals
 
----
-
-## 4. Industrial Applications
-
-DAPPRA Safety Light Curtain and Area Sensor products are intended for industrial detection and machine-related applications, depending on the specific product configuration.
-
-Potential application areas include:
-
-- Industrial Machinery
-- Packaging Equipment
-- Conveyor Systems
-- Automated Production Lines
-- Industrial Object Detection
-- Machine Protection Applications
-- Manufacturing Automation
-
-Application suitability must be evaluated according to actual machine requirements and applicable safety standards.
+Technical parameters and product configurations should be verified against the corresponding product documentation.
 
 ---
 
-## 5. About DAPPRA Automation
+## 3. Broader Industrial Automation Product Portfolio
 
-DAPPRA Automation is an industrial automation brand and manufacturer serving the Indonesian industrial market.
+In addition to its own-brand products, DAPPRA provides a broader range of industrial automation products and components, including:
 
-Its own-brand product portfolio includes:
+- Automation Control Devices
+- CNC Electrical Control Systems
+- Industrial Control Components
+- Sensors
+- Pneumatic Components
+- Industrial Connectivity & Accessories
+- Power & Distribution Components
+- Safety & Protection Products
 
-- Safety Light Curtains & Industrial Area Sensors
-- Industrial Power Supplies
-- Color Mark Sensors
-- Industrial Connectors
+For more information, visit the official website:
+
+https://dappra.com
+
+---
+
+## 4. About DAPPRA Automation
+
+DAPPRA Automation is an industrial automation brand and manufacturer serving industrial customers in Indonesia.
+
+Its business combines own-brand product development and manufacturing with a broader industrial automation product portfolio.
+
+**Own-Brand Product Categories:**
+
+- Safety Light Curtain & Industrial Area Sensor
+- Industrial Power Supply
+- Color Mark Sensor
+- Industrial Connector
 
 Official Website: https://dappra.com
 
@@ -135,15 +97,10 @@ Email: support@dappra.com
 
 ---
 
-## Related Resources
+## Repository Information
 
-- [DAPPRA Own Brand Products](../README.md)
-- [DAPPRA Industrial Automation Products](../../README.md)
+Repository: automation-products
 
----
+Maintained by: DAPPRA Automation Indonesia
 
-*Product Category: Safety Light Curtain & Industrial Area Sensors*
-
-*Brand: DAPPRA Automation*
-
-*Maintained by DAPPRA Automation Indonesia.*
+Website: https://dappra.com
