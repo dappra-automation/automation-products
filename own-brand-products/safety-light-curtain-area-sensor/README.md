@@ -33,7 +33,7 @@ DAPPRA offers seven series to address different machine protection and installat
 | DRM | Relay Output Safety Curtain | 20 / 40 mm | 3 m | Aluminum Alloy |
 | DRS | Diffuse-Reflection Area Sensor | 40 mm | 0.1–1200 mm | Single-Side Sensing |
 
-*Detection distances and available output configurations vary by series and model. Refer to each series page for detailed specifications.*
+Detection distances and available output configurations vary by series and model. Refer to each series page for detailed specifications.
 
 ## 3. Explore the Seven Product Series
 
@@ -51,10 +51,12 @@ Key characteristics:
 - Custom detection distance up to 8 m.
 - IP65 protection rating.
 
-Official series page:  
-https://dappra.com/dpr-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/dpr-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [dpr-series.md](dpr-series.md)
 
 ### 3.2 DPB Series – Front Ultra-Thin Safety Light Curtain
@@ -71,10 +73,12 @@ Key characteristics:
 - NPN / PNP / Relay output options.
 - IP65 protection rating.
 
-Official series page:  
-https://dappra.com/dpb-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/dpb-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [dpb-series.md](dpb-series.md)
 
 ### 3.3 DPC Series – Side Ultra-Thin Safety Light Curtain
@@ -91,10 +95,12 @@ Key characteristics:
 - NPN / PNP / Relay output options.
 - IP65 protection rating.
 
-Official series page:  
-https://dappra.com/dpc-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/dpc-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [dpc-series.md](dpc-series.md)
 
 ### 3.4 DPL Series – Multi-Pitch High-Resolution Safety Light Curtain
@@ -110,10 +116,12 @@ Key characteristics:
 - NPN / PNP / Relay output options.
 - IP65 protection rating.
 
-Official series page:  
-https://dappra.com/dpl-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/dpl-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [dpl-series.md](dpl-series.md)
 
 ### 3.5 DPF Series – Heavy-Duty Press Machine Safety Light Curtain
@@ -129,10 +137,12 @@ Key characteristics:
 - 3 m standard detection distance.
 - Custom detection distance up to 20 m.
 
-Official series page:  
-https://dappra.com/dpf-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/dpf-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [dpf-series.md](dpf-series.md)
 
 ### 3.6 DRM Series – Relay Output Safety Light Curtain
@@ -148,10 +158,12 @@ Key characteristics:
 - IP65 protection rating.
 - Aluminum alloy housing.
 
-Official series page:  
-https://dappra.com/drm-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/drm-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [drm-series.md](drm-series.md)
 
 ### 3.7 DRS Series – Diffuse-Reflection Area Sensor
@@ -168,10 +180,12 @@ Key characteristics:
 - NPN / PNP / Relay output options.
 - IP65 protection rating.
 
-Official series page:  
-https://dappra.com/drs-series-safety-light-curtain/
+Official series page:
 
-GitHub documentation:  
+https://dappra.com/drs-series-industrial-area-sensor-safety-light-curtain/
+
+GitHub documentation:
+
 [drs-series.md](drs-series.md)
 
 ## 4. How to Select the Right Series
@@ -258,13 +272,13 @@ Use the following links to access the relevant documentation:
 
 | Series | Official Product Page | GitHub Documentation |
 |---|---|---|
-| DPR | [Official Page](https://dappra.com/dpr-series-safety-light-curtain/) | [dpr-series.md](dpr-series.md) |
-| DPB | [Official Page](https://dappra.com/dpb-series-safety-light-curtain/) | [dpb-series.md](dpb-series.md) |
-| DPC | [Official Page](https://dappra.com/dpc-series-safety-light-curtain/) | [dpc-series.md](dpc-series.md) |
-| DPL | [Official Page](https://dappra.com/dpl-series-safety-light-curtain/) | [dpl-series.md](dpl-series.md) |
-| DPF | [Official Page](https://dappra.com/dpf-series-safety-light-curtain/) | [dpf-series.md](dpf-series.md) |
-| DRM | [Official Page](https://dappra.com/drm-series-safety-light-curtain/) | [drm-series.md](drm-series.md) |
-| DRS | [Official Page](https://dappra.com/drs-series-safety-light-curtain/) | [drs-series.md](drs-series.md) |
+| DPR | [Official Page](https://dappra.com/dpr-series-industrial-area-sensor-safety-light-curtain/) | [dpr-series.md](dpr-series.md) |
+| DPB | [Official Page](https://dappra.com/dpb-series-industrial-area-sensor-safety-light-curtain/) | [dpb-series.md](dpb-series.md) |
+| DPC | [Official Page](https://dappra.com/dpc-series-industrial-area-sensor-safety-light-curtain/) | [dpc-series.md](dpc-series.md) |
+| DPL | [Official Page](https://dappra.com/dpl-series-industrial-area-sensor-safety-light-curtain/) | [dpl-series.md](dpl-series.md) |
+| DPF | [Official Page](https://dappra.com/dpf-series-industrial-area-sensor-safety-light-curtain/) | [dpf-series.md](dpf-series.md) |
+| DRM | [Official Page](https://dappra.com/drm-series-industrial-area-sensor-safety-light-curtain/) | [drm-series.md](drm-series.md) |
+| DRS | [Official Page](https://dappra.com/drs-series-industrial-area-sensor-safety-light-curtain/) | [drs-series.md](drs-series.md) |
 
 ## 8. About DAPPRA
 
@@ -274,8 +288,10 @@ The Industrial Area Sensor & Safety Light Curtain lineup provides multiple optic
 
 For product selection, technical documentation, and application support, visit the official DAPPRA website.
 
-**Official Website:**  
+Official Website:
+
 https://dappra.com/
 
-**Product Category:**  
+Product Category:
+
 https://dappra.com/industrial-area-sensor-safety-light-curtain/
